@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
-import 'package:yadplayer/Authorize/authorize.dart';
+import 'package:yadplayer/authorize/authorize.dart';
 import 'package:yadplayer/file_browser/file_browser.dart';
 import 'package:yadplayer/key_storage.dart';
 import 'package:yadplayer/page_manager.dart';
